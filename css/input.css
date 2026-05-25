@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --darkBlue: #0f172a;
+    --blueShade: #152032;
+    --lightBlue: #3b82f6;
+    --purpleAccent: #a855f7;
+    --greenAccent: #22c55e;
+}
+
+@layer utilities {
+    .bg-darkBlue { background-color: var(--darkBlue); }
+    .bg-blueShade { background-color: var(--blueShade); }
+    .bg-lightBlue { background-color: var(--lightBlue); }
+    
+    .text-lightBlue { color: var(--lightBlue); }
+    .text-greenAccent { color: var(--greenAccent); }
+    .text-purpleAccent { color: var(--purpleAccent); }
+    
+    .border-lightBlue\/30 { border-color: rgba(59, 130, 246, 0.3); }
+    .border-greenAccent\/30 { border-color: rgba(34, 197, 94, 0.3); }
+    .border-purpleAccent\/30 { border-color: rgba(168, 85, 247, 0.3); }
+    
+    .bg-lightBlue\/10 { background-color: rgba(59, 130, 246, 0.1); }
+    .bg-greenAccent\/10 { background-color: rgba(34, 197, 94, 0.1); }
+    .bg-purpleAccent\/10 { background-color: rgba(168, 85, 247, 0.1); }
+    
+    .shadow-lightBlue\/20 { --tw-shadow-color: rgba(59, 130, 246, 0.2); }
+    .shadow-lightBlue\/10 { --tw-shadow-color: rgba(59, 130, 246, 0.1); }
+}
+
+.desktop-nav-links,
+.desktop-action-btn {
+    display: none;
+}
+
+.mobile-hamburger-icon {
+    display: block;
+}
+
+/* Tablet / Desktop */
+@media (min-width: 768px) {
+    .desktop-nav-links {
+        display: flex !important;
+    }
+    
+    .desktop-action-btn {
+        display: block !important;
+    }
+    
+    .mobile-hamburger-icon {
+        display: none !important;
+    }
+}
